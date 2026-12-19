@@ -1,14 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="title">
-  <title id="title">Berkant Kul · Web ve mobil uygulamalar</title>
+  <title id="title">Berkant Kul · Web/Mobil Apps/Tarih</title>
 
   <rect x="1" y="1" width="958" height="288" rx="16" fill="#22211f" stroke="#514c45" stroke-width="2"/>
   <path d="M62 64H898" stroke="#514c45" stroke-width="2"/>
 
   <text x="60" y="159" fill="#f6f0e7" font-family="Georgia, Times New Roman, serif" font-size="82" letter-spacing="-3">Berkant Kul</text>
-  <text x="64" y="208" fill="#d8cdbf" font-family="Segoe UI, system-ui, sans-serif" font-size="30">Web ve mobil uygulamalar</text>
+  <text x="64" y="208" fill="#d8cdbf" font-family="Segoe UI, system-ui, sans-serif" font-size="30">Web/Mobil Apps/Tarih</text>
 
   <g transform="translate(758 94)">
     <rect width="140" height="140" rx="6" fill="#e8aa82"/>
-    <path d="M31 91V49h15c12 0 18 4 18 11 0 6-4 9-9 10 8 1 12 5 12 10 0 7-6 11-18 11H31zm0-21h18m30-21v42m0-20 29-22M82 69l28 22" fill="none" stroke="#28211e" stroke-width="5" stroke-linecap="square" stroke-linejoin="round"/>
+    <g fill="none" stroke="#28211e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M70 120V44c0-10-9-22-18-25-7-2-12 4-9 9 3 4 9 1 8-3"/>
+      <path d="M70 44H52c-16 0-26 6-26 16 0 9 7 14 19 14h25c-31 0-45 11-45 24 0 12 12 19 29 19h16"/>
+      <path d="M70 74c10 0 16-6 22-14l16-20M70 74c11 0 17-6 25-4 16 4 23 22 17 42l-2 8"/>
+    </g>
   </g>
 </svg>
