@@ -1,31 +1,22 @@
-# Berkant Kul
+<div align="center">
+  <img src="./assets/profil.svg" width="960" alt="Berkant Kul · Web, mobil ve dijital deneyler">
+  <p><a href="https://berkantkul.com.tr/">Kişisel sitem</a> · <a href="https://github.com/berkantkull?tab=repositories">Tüm projeler</a></p>
+</div>
 
-Web ve mobil uygulamalar geliştiriyorum. En çok haritalar ve tarayıcıda oynanan küçük oyunlar üzerine çalışmayı seviyorum.
+Ben Berkant. Web ve mobil uygulamalar geliştiriyorum. Bazen tarihi bir rotayı haritaya taşıyorum, bazen de eski telefon oyunlarından esinlenip tarayıcıda oynanabilen bir oyun yapıyorum.
 
-[Kişisel sitem](https://berkantkul.com.tr/) · [Tüm repolar](https://github.com/berkantkull?tab=repositories)
+## Öne çıkan · Earth Live
 
-## Earth Live
+Depremleri, uçakları ve uyduları aynı 3B küre üzerinde izleyebildiğin bir dünya haritası.
 
-Depremleri, uçakları ve uyduları tek bir 3B haritada anlık olarak takip et.
+[Canlı haritayı aç](https://berkantkull.github.io/earth-live/) · [Kaynak kodu](https://github.com/berkantkull/earth-live)
 
-[Haritayı aç ↗](https://berkantkull.github.io/earth-live/) · [Kaynak kodu](https://github.com/berkantkull/earth-live)
+## Projelerden birkaç tane
 
-[![Earth Live projesinin kapağı](https://berkantkull.github.io/earth-live/og-image.jpg)](https://berkantkull.github.io/earth-live/)
+- **[Kadeş Atlası](https://github.com/berkantkull/kades-atlasi)** — II. Ramses’in Kadeş Seferi’ni haritada adım adım takip et. [Haritayı aç](https://berkantkull.github.io/kades-atlasi/)
+- **[Saklı Anı Kutusu](https://github.com/berkantkull/sakli-ani-kutusu)** — Fotoğrafını, notunu ve şarkını bir araya getirip sevdiklerine bir anı kutusu gönder. [Kutu oluştur](https://saklianikutusu.berkantkul.com.tr/)
+- **[Five Minutes Lab](https://github.com/berkantkull/five-minutes-lab)** — Beş dakikalık oyunlar ve tarayıcı deneyleri. [Laboratuvara gir](https://berkantkull.github.io/five-minutes-lab/)
+- **[Solfej Aynası](https://github.com/berkantkull/solfej-aynasi)** — Notayı söyle, sesinin hedef notaya ne kadar yaklaştığını grafikte gör. [Alıştırma yap](https://berkantkull.github.io/solfej-aynasi/)
+- **[Birinci Vites](https://github.com/berkantkull/birinci-vites)** — Ehliyet sınavına ve direksiyon eğitimine hazırlık için geliştirdiğim mobil uygulama.
 
-## Seçili projeler
-
-**[Kadeş Atlası](https://github.com/berkantkull/kades-atlasi)** · [Haritayı aç ↗](https://berkantkull.github.io/kades-atlasi/)<br>
-II. Ramses’in Kadeş Seferi’ni adım adım izleyebildiğin bir tarih haritası.
-
-**[Saklı Anı Kutusu](https://github.com/berkantkull/sakli-ani-kutusu)** · [Kutu hazırla ↗](https://saklianikutusu.berkantkul.com.tr/)<br>
-Fotoğraf, not ve şarkıyla hazırlayıp tek linkle paylaşabildiğin bir hediye.
-
-**[Solfej Aynası](https://github.com/berkantkull/solfej-aynasi)** · [Alıştırma yap ↗](https://berkantkull.github.io/solfej-aynasi/)<br>
-Söylediğin notayı hedef notayla karşılaştıran bir solfej çalışma aracı.
-
-**[Birinci Vites](https://github.com/berkantkull/birinci-vites)**<br>
-B sınıfı ehliyet sınavı ve direksiyon eğitimi için mobil uygulama.
-
-### Oyunlar ve deneyler
-
-[Five Minutes Lab](https://berkantkull.github.io/five-minutes-lab/) · [Cep Yılanı](https://berkantkull.github.io/cep-yilani/) · [Foto Bounce](https://berkantkull.github.io/foto-bounce/)
+Retro oyunlara meraklıysan [Cep Yılanı](https://berkantkull.github.io/cep-yilani/) ve [Foto Bounce](https://berkantkull.github.io/foto-bounce/) tarayıcıda oynanabiliyor.
