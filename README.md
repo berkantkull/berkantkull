@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profil.svg" width="960" alt="Berkant Kul · Web, mobil ve dijital deneyler">
+  <img src="./assets/profil-kapagi.svg" width="960" alt="Berkant Kul · Web ve mobil uygulamalar">
   <p><a href="https://berkantkul.com.tr/">Kişisel sitem</a> · <a href="https://github.com/berkantkull?tab=repositories">Tüm projeler</a></p>
 </div>
 
