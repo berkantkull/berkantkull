@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profil-tam-logo-mobile.svg" width="960" alt="Berkant Kul · Web/Mobile Apss/Tarih">
+  <img src="./assets/profil-mobile-apps.svg" width="960" alt="Berkant Kul · Web/Mobile Apps/Tarih">
   <p><a href="https://berkantkul.com.tr/">Kişisel sitem</a> · <a href="https://github.com/berkantkull?tab=repositories">Tüm projeler</a></p>
 </div>
 
